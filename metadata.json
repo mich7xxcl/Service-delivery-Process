@@ -1,0 +1,6 @@
+{
+  "name": "Service Delivery Process Map",
+  "description": "Interactive cross-functional swimlane workflow diagram covering Contract Readiness through Post-Job Performance Evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
